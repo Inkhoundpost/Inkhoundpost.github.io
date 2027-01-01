@@ -1,0 +1,40 @@
+:root { --navy: #1E3346; --cream: #F7EEDC; --gold: #C9A44C; --paper: #FBF7EF; --ink: #1E3346; --muted: #4F5D6B; }
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.55 Georgia, "Times New Roman", serif; }
+img { max-width: 100%; height: auto; display: block; }
+.top { background: var(--navy); padding: 14px 16px; text-align: center; }
+.brand { color: var(--cream); text-decoration: none; font-weight: bold; letter-spacing: .06em;
+  text-transform: uppercase; font-size: 15px; }
+.foot { text-align: center; color: var(--muted); font-size: 14px; padding: 32px 16px; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
+h1 { font-size: 26px; }
+h2 { font-size: 22px; margin-top: 1.6em; }
+.btn { display: block; text-align: center; padding: 15px 18px; margin: 12px 0; border-radius: 10px;
+  font: bold 18px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; text-decoration: none; }
+.btn.amazon { background: var(--gold); color: var(--navy); }
+.btn.save { background: #E60023; color: #fff; }
+.btn.free { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+.btn:hover { filter: brightness(1.06); }
+.pin { max-width: 1040px; margin: 0 auto; padding: 16px; }
+.pin-img { border-radius: 12px; box-shadow: 0 6px 24px rgba(30,51,70,.18); margin: 0 auto 20px; }
+.pin-text p { color: var(--muted); }
+.btn.top { margin: 0 0 14px; font-size: 1.1em; }   /* phones: Amazon button above the pin image */
+@media (min-width: 820px) {
+  .btn.top { display: none; }
+  .pin { display: grid; grid-template-columns: minmax(0, 520px) 1fr; gap: 40px; align-items: start; padding-top: 32px; }
+  h1 { font-size: 32px; }
+}
+.home { max-width: 1040px; margin: 0 auto; padding: 8px 16px; }
+.tagline { text-align: center; font-size: 20px; margin: 24px 0 8px; }
+.books { display: grid; gap: 20px; }
+.book { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center;
+  background: #fff; border-radius: 12px; padding: 14px; box-shadow: 0 2px 10px rgba(30,51,70,.08); }
+.book img { border-radius: 4px; }
+.book p { color: var(--muted); font-size: 15px; margin: 0; }
+@media (min-width: 820px) { .books { grid-template-columns: 1fr 1fr; } }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+@media (min-width: 820px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+.tile { color: var(--ink); text-decoration: none; font-size: 14px; }
+.tile img { border-radius: 8px; margin-bottom: 6px; box-shadow: 0 2px 8px rgba(30,51,70,.12); }
